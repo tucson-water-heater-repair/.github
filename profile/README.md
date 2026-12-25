@@ -2,15 +2,13 @@
 
 # Tucson Water Heater Repair
 
-## 24/7 hot-water help in Tucson, Arizona
+## 24/7 water heater service in Tucson, Arizona
 
 Call **[(520) 655-0076](tel:+15206550076)** any hour, or visit **[tucsonwaterheaterrepair.com](https://tucsonwaterheaterrepair.com/)**.
 
-Tucson Water Heater Repair is a referral service that connects Tucson homeowners and businesses with local independent water heater professionals for gas, electric, tankless and hybrid systems. Callers can arrange help with repair, replacement, installation and maintenance, including flushing and descaling.
+Tucson Water Heater Repair provides water heater repair, replacement, installation, and maintenance in Tucson for gas, electric, tankless, and hybrid systems, including flushing and descaling.
 
 - **Contact:** Paul Lennox
 - **Email:** tucsonwaterheaterrepair@gmail.com
 - **Address:** 5151 E Broadway Blvd, Tucson, AZ 85711
 - **Hours:** Open 24 hours, 7 days a week
-
-Tucson Water Heater Repair does not directly perform plumbing work. The independent professional who accepts a job provides the service and confirms scope and cost before work begins.
