@@ -1,6 +1,6 @@
-# Tucson Water Heater Repair
+<img width="1448" height="1086" alt="hero" src="https://github.com/user-attachments/assets/2bf26dbb-8432-4aa4-aacc-a4a850db164e" />
 
-![Tucson Water Heater Repair](hero.jpg)
+# Tucson Water Heater Repair
 
 ## 24/7 hot-water help in Tucson, Arizona
 
